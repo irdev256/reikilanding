@@ -65,34 +65,6 @@ export default function Footer() {
               </Link>
             </Stack>
           </Grid>
-          {/* Ubicación */}
-          {/* <Grid size={{ xs: 12, md: 3 }}>
-            <Stack spacing={1.2} alignItems={{ xs: 'center', md: 'flex-start' }}>
-              <Typography variant="h6" fontWeight={500}>
-                Ubicación
-              </Typography>
-
-              <Link
-                href={GOOGLE_MAPS_LINK}
-                target="_blank"
-                rel="noopener noreferrer"
-                underline="none"
-                color="text.secondary"
-                sx={{
-                  display: 'inline-flex',
-                  alignItems: 'center',
-                  justifyContent: { xs: 'center', md: 'flex-start' },
-                  gap: 0.5,
-                  textAlign: 'center',
-                  '&:hover': {
-                    color: 'text.primary',
-                  },
-                }}
-              >
-                📍 Av. Córdoba 3621 - Palermo
-              </Link>
-            </Stack>
-          </Grid> */}
           {/* Seguime en */}
           <Grid size={{ xs: 12, md: 4 }}>
             <Stack alignItems={{ xs: 'center', md: 'flex-start' }}>
